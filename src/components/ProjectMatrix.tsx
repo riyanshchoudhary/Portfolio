@@ -30,7 +30,7 @@ const PROJECTS = [
     title: "MonkHex",
     tags: ["Next.js", "Canvas", "GSAP", "Systems"],
     description:
-      "High-performance interactive systems. Utilizing Canvas-based frame sequences and GSAP-driven timelines to create cinematic product storytelling.",
+      "A high-fidelity state tracking system. Leveraging unified reactive state engines and custom Canvas components to map geometric metrics with ultra-low latency.",
     url: "https://monkhex.vercel.app/",
   },
 ];
